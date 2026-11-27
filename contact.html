@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Contact Kaviya about a project or collaboration.">
+  <title>Contact — Kaviya</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Kaviya, home">K<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a class="nav-contact" href="contact.html" aria-current="page">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="contact section-pad" aria-labelledby="contact-title">
+      <div class="section-wrap contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">04 — SAY HELLO</p>
+          <h1 id="contact-title">Have something<br>good in <span>mind?</span></h1>
+          <p>This demo form validates your details in your browser, but it does not send or store a message. Replace this sample contact address with your own.</p>
+          <a class="contact-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required>
+            <span class="field-error" id="name-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <span class="field-error" id="email-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="message">A little about your idea</label>
+            <textarea id="message" name="message" rows="4" placeholder="What's on your mind?" required></textarea>
+            <span class="field-error" id="message-error"></span>
+          </div>
+          <button class="button button-light" type="submit">Check my message <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <a class="wordmark" href="index.html" aria-label="Kaviya, home">K<span>.</span></a>
+      <p>Made with intention <span aria-hidden="true">✳</span> <span id="current-year"></span></p>
+      <a class="back-to-top" href="index.html">Back to home ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
